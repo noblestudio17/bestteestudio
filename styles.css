@@ -148,7 +148,7 @@
     .service p { max-width: 290px; margin: 0; color: var(--surface-muted); font-size: 12px; line-height: 1.8; }
 
     .contact { position: relative; overflow: hidden; padding: 105px 0; background: var(--accent); color: var(--accent-ink); }
-    .contact::after { content: "B"; position: absolute; right: 6%; top: -150px; color: rgb(23 24 21 / 5%); font: italic 530px/.9 var(--serif); pointer-events: none; animation: float-mark 7s ease-in-out infinite; }
+    .contact::after { content: "I"; position: absolute; right: 6%; top: -150px; color: rgb(23 24 21 / 5%); font: italic 530px/.9 var(--serif); pointer-events: none; animation: float-mark 7s ease-in-out infinite; }
     .contact-inner { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: end; gap: 35px; }
     .contact .eyebrow { color: var(--accent-muted); }
     .contact h2 { max-width: 650px; margin: 18px 0 14px; font: 500 clamp(46px, 6vw, 76px)/1.02 var(--serif); letter-spacing: -.05em; }
